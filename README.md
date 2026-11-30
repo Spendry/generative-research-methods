@@ -11,7 +11,7 @@ A curriculum for framework engineering, published together with the practice man
 
 Start with the curriculum's five axioms; the guide is their operating instructions.
 
-The documents reference frameworks not yet published (Boundary-Native Set Theory, Compositional Intelligence Theory, the Mediation Paradox). Both stand on their own; the referenced releases will get their own repos.
+The documents reference three frameworks. Boundary-Naive Set Theory is published on Zenodo as two papers: [the nine axioms](https://doi.org/10.5281/zenodo.24523337) and [a non-explosion result](https://doi.org/10.5281/zenodo.24523356). Compositional Intelligence Theory and the Mediation Paradox are not yet published and will get their own releases. Both documents stand on their own.
 
 ## License
 

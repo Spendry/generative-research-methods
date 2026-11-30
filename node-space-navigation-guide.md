@@ -8,7 +8,7 @@ A Manual for Pre-Linguistic Synthesis
 
 # A Note on Referenced Frameworks
 
-This guide references several frameworks that are not yet published: Boundary-Native Set Theory, the formal mathematics underlying node-space dynamics; Compositional Intelligence Theory, on how simple components create emergent complexity; and the Mediation Paradox, on why removing difficulty destroys understanding capacity. Each will receive its own release.
+This guide references three frameworks. Boundary-Naive Set Theory, the formal mathematics underlying node-space dynamics, is published on Zenodo as two papers: [the nine axioms](https://doi.org/10.5281/zenodo.24523337) and [a non-explosion result](https://doi.org/10.5281/zenodo.24523356). Two are not yet published: Compositional Intelligence Theory, on how simple components create emergent complexity; and the Mediation Paradox, on why removing difficulty destroys understanding capacity. Each will receive its own release.
 
 The practice requires none of them. The guide stands on its own as operating instructions; the references mark where the formal foundations will attach once published.
 
@@ -844,8 +844,8 @@ This is how biological cognition works. Simple neurons plus simple connections p
 
 * * *
 
-Boundary-Native Set Theory Connection
--------------------------------------
+Boundary-Naive Set Theory Connection
+------------------------------------
 
 BNST formalizes what node-space navigation demonstrates experientially.
 
