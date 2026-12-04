@@ -15,4 +15,4 @@ The documents reference three frameworks. Boundary-Naive Set Theory is published
 
 ## License
 
-© Sammuel Pendry, released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+© S. Pendry, released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

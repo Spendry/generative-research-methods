@@ -6,7 +6,7 @@
 **Framework register:** Heterodox Structure Framework Engineering
 **Formal register:** Generative Research Methods (GRM)
 
-*Drafted July 3, 2026. Sammuel Pendry, with formalization by Claude (Anthropic). CC BY 4.0. This document is the curriculum published before the credential, on the principle that knowledge ships first and apparatus follows if the world wants it.*
+*Drafted July 3, 2026. S. Pendry, with formalization by Claude (Anthropic). CC BY 4.0. This document is the curriculum published before the credential, on the principle that knowledge ships first and apparatus follows if the world wants it.*
 
 ---
 
